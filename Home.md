@@ -9,6 +9,7 @@ This wiki documents the internal architecture, concurrency model, and data persi
 - [[Concurrency & Thread Safety]] - How we handle multiple clients safely.
 - [[Persistence (AOF)]] - How data survives server restarts.
 - [[TTL & Expiry Mechanism]] - How keys expire and are cleaned up.
+- [[Data Structures (List & Hash)]] - How we implemented Lists and Hashes using interfaces.
 
 ## Quick Links
 - [Source Code](https://github.com/your-username/goredis)
